@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -258,6 +259,11 @@ body {
     color: #5d5d5d;
 }
 
+.btn-pause {
+    background: linear-gradient(135deg, #feca57, #ff9f43);
+    color: #8b5a2b;
+}
+
 .btn:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 25px rgba(0,0,0,0.2);
@@ -267,7 +273,7 @@ body {
     transform: translateY(0);
 }
 
-.game-over, .level-complete, .game-complete, .skip-confirm {
+.game-over, .level-complete, .game-complete, .skip-confirm, .pause-modal {
     position: absolute;
     top: 0;
     left: 0;
@@ -285,7 +291,7 @@ body {
     border-radius: 24px;
 }
 
-.game-over.show, .level-complete.show, .game-complete.show, .skip-confirm.show {
+.game-over.show, .level-complete.show, .game-complete.show, .skip-confirm.show, .pause-modal.show {
     opacity: 1;
     pointer-events: all;
 }
