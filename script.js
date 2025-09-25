@@ -563,3 +563,13 @@ function restartGame() {
 
 // Start the game
 initGame();
+
+function pauseGame() {
+    clearInterval(timerInterval);
+    document.getElementById('pauseModal').classList.add('show');
+}
+
+function resumeGame() {
+    document.getElementById('pauseModal').classList.remove('show');
+    startTimer();
+}
