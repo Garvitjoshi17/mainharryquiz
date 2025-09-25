@@ -25,6 +25,7 @@
 
         <div class="controls">
             <button class="btn btn-hint" onclick="showHint()">💡 Hint</button>
+            <button class="btn btn-pause" onclick="pauseGame()">⏸️ Pause</button>
             <button class="btn btn-skip" onclick="skipQuestion()">⏭️ Skip</button>
         </div>
 
@@ -60,6 +61,14 @@
                     <button class="btn btn-skip" onclick="confirmSkip()">Yes, Skip</button>
                     <button class="btn btn-hint" onclick="closeSkipConfirm()">Cancel</button>
                 </div>
+            </div>
+        </div>
+
+        <div class="pause-modal" id="pauseModal">
+            <div class="modal-content">
+                <div class="modal-title">You Stopped The Timer</div>
+                <div class="modal-text">The game is paused.</div>
+                <button class="btn btn-next" onclick="resumeGame()">▶️ Resume</button>
             </div>
         </div>
     </div>
